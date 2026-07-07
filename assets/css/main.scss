@@ -1,0 +1,65 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+@charset "utf-8";
+
+@use "sass:math";
+@use "sass:string";
+
+@use "variables" with (
+  $max-content-width: {{ site.max_width | default:  "930px" }}
+);
+
+@use "themes";
+@use "layout";
+
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+:root {
+  --global-theme-color: #004191;
+  --global-hover-color: #004191;
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #004191;
+  --global-hover-color: #004191;
+}
+
+.cv ul.list-group {
+  list-style: none;
+  padding-left: 0;
+}
+
+.cv ul.list-group > li.list-group-item {
+  list-style: none;
+}
+
+.cv ul.list-group > li.list-group-item::marker {
+  content: "";
+}
+
+.cv table.table-cv td,
+.cv table.table-cv th {
+  border-top: 0;
+}
+
+.cv .date-column {
+  transform: translateY(-5px);
+}
+
+.cv .date-column p.location {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0.25rem 0 0;
+}

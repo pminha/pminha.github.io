@@ -1,0 +1,79 @@
+cv:
+  name: Minha Park
+  label: Integrated M.S. / Ph.D. student
+  email: pminha@kaist.ac.kr
+  location: Daejeon, South Korea
+  summary: >
+    Integrated M.S. / Ph.D. student in Chemistry at KAIST, working on computational and AI-based chemistry.
+
+  sections:
+    Education:
+      - institution: KAIST
+        location: Daejeon, South Korea
+        area: Department of Chemistry
+        studyType: Integrated M.S. / Ph.D.
+        start_date: 2026
+        end_date: present
+        highlights:
+          - Intelligent Chemistry Lab, supervised by Prof. Woo Youn Kim.
+      - institution: KAIST
+        location: Daejeon, South Korea
+        area: "Major: Chemistry; Minor: School of Computer Science, AI Special Designated Major"
+        studyType: Bachelor of Science
+        start_date: 2019
+        end_date: 2025
+        highlights:
+          - Dean's List, Fall 2023.
+          - Undergraduate research intern at Intelligent Chemistry Lab, supervised by Prof. Woo Youn Kim.
+      - institution: American International School Chennai
+        location: Chennai, Tamil Nadu, India
+        studyType: Middle, High School Diploma
+        start_date: 2012
+        end_date: 2019
+        highlights:
+          - Student Council Vice President
+          - Completed 10 AP courses and 2 IB certificate courses
+
+    Experience:
+      - company: Intelligent Chemistry Lab, KAIST
+        position: Graduate Student Researcher
+        location: Daejeon, South Korea
+        start_date: 2026
+        end_date: present
+        highlights:
+          - Working on co-folding models and AI-based biochemistry.
+
+    Publications:
+      - title: How Do Co-Folding Models Organize Structural Information?
+        authors:
+          - Minha Park
+          - Shinwoo Kim
+          - Seokhyun Moon
+          - Hyeongwoo Kim
+          - Gyuho Jeon
+          - Woo Youn Kim
+        publisher: ICML 2026 Workshop on Generative and Agentic AI for Biology
+        releaseDate: 2026
+        url: https://openreview.net/forum?id=6RE3ehQV0a
+
+    # Projects:
+    #   - name: Project name
+    #     summary: One-sentence project description.
+    #     highlights:
+    #       - Method, dataset, or result.
+
+    Skills:
+      - name: Computational/AI Chemistry
+        keywords: Molecular modeling, protein structure, machine learning
+      - name: Programming, Coding
+        keywords: Python, PyTorch, Bash
+
+    Awards:
+      - title: Shim, Hong-Ku Scholarship
+        date: 2026
+        awarder: Department of Chemistry, KAIST
+        summary: Scholarship awarded to students with outstanding graduate admission records.
+      - title: Dean's List
+        date: 2023
+        awarder: Department of Chemistry, KAIST
+        summary:

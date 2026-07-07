@@ -1,0 +1,16 @@
+{
+  "basics": {
+    "name": "Minha Park",
+    "label": "Integrated M.S. / Ph.D. student",
+    "email": "",
+    "location": {
+      "city": "Daejeon",
+      "countryCode": "KR"
+    },
+    "summary": ""
+  },
+  "education": [],
+  "publications": [],
+  "projects": [],
+  "skills": []
+}
